@@ -11,7 +11,7 @@ export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}
 export ICON=/usr/share/icons/hicolor/scalable/apps/xiphos.svg
 export DESKTOP=/usr/share/applications/xiphos.desktop
 export STARTUPWMCLASS=xiphos
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 
 # Deploy dependencies
 quick-sharun /usr/bin/xiphos /usr/bin/xiphos-nav
